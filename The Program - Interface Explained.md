@@ -1,1 +1,1 @@
-Coming Soon
+[<- Main Page](../wiki/Home)
