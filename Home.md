@@ -10,7 +10,7 @@ Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download
 
 * [Setting up the server](../wiki/Setting%20up%20the%20server)
 * [Running the program - Interface explained](../wiki/The%20Program%20-%20Interface%20Explained)
-* [Installing admin tools (Webmin etc.)](../wiki/)
+* [Installing admin tools (Webmin etc.)](../wiki/Admin%20Tools)
 
 
 
