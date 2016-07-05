@@ -2,6 +2,12 @@
 
 Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download the program, what is needed to run it and how to use the program.
 
+## In detail explanations
+
+* Setting up the server
+* Running the program - Interface explained
+
+
 ## Download
 
 The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuilder-1.0-RELEASE.jar](Link URL)
@@ -9,8 +15,7 @@ The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuild
 To run the program you must have JRE 1.8 or later installed on the computer which is going to be running it. If you have all the dependencies then it should work if you double click the file or you can run it from the command line with: 
 
 ```bash
-java -jar ADDCBuilder-1.0-RELEASE.jar
-
+$ java -jar ADDCBuilder-1.0-RELEASE.jar
 ```
 
 ## Server set-up
@@ -60,3 +65,6 @@ $ sudo smbclient -L hostname.domain.net -U 'administrator'
 
 $ sudo smbclient //localhost/netlogon -U 'administrator'
 ```
+
+## How does the program work.
+Essentially the program works on the algorithm provided by Jim Shaver in his blog, if you wish to understand why something is done the way it is done then consult his blog or his VOD at: [https://jimshaver.net/2016/05/30/setting-up-an-active-directory-domain-controller-using-samba-4-on-ubuntu-16-04/](Link URL)
