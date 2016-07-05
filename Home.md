@@ -8,7 +8,7 @@ The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuild
 
 To run the program you must have JRE 1.8 or later installed on the computer which is going to be running it. If you have all the dependencies then it should work if you double click the file or you can run it from the command line with: 
 
-```
+```bash
 java -jar ADDCBuilder-1.0-RELEASE.jar
 
 ```
@@ -26,12 +26,37 @@ java -jar ADDCBuilder-1.0-RELEASE.jar
 
 **Note:** It is recommended to update packages and run upgrades prior to running the automated program as it does not post console messages in real time.
 
-```
-sudo apt update && sudo apt upgrade -y
+```bash
+$ sudo apt update && sudo apt upgrade -y
 ```
 
 ## Creating an ADDC with the program.
 
 * Configure server according to the previous step.
 * Run program and enter the appropriate details, if you are confused about what to enter where hover over the fields with your cursor.
-* Press Create ADDC and wait, the set-up 
+* Press Create ADDC and wait, the set-up can take up to 30 min or even longer depending on your internet (Some packages might get updated and some need to be installed).
+
+**NOTE** The program will look like it is stuck at some points, usually after it has started to download or upgrade packages, that's why it is recommended to run upgrades prior to running the program. 
+Common places where the script will get stuck are (console outputs):
+* Updating packages and running upgrades.
+* Installing new packages.
+* Rebooting (This should not take too long)
+* Installing samba and provisioning domain (Since it is installing new packages again, it might take a while)
+
+## How do I know the program succeeded.
+
+The final output of the program is a DNS test. Take a look at what the program outputs, if it says that there are SRV records for ldap, kerberos and A record for the server.domain then the program worked.
+
+You can run additional tests by running the following commands:
+
+```bash
+# Replace DOMAIN.NET with your fully qualified domain, needs to be in CAPS
+$ kinit administrator@DOMAIN.NET
+
+$ klist
+
+# Replace hostname with the name of the machine and domain.net with your FQD, can be lower case.
+$ sudo smbclient -L hostname.domain.net -U 'administrator'
+
+$ sudo smbclient //localhost/netlogon -U 'administrator'
+```
