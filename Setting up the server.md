@@ -29,20 +29,20 @@ Honestly you can answer what ever you want to those prompts as long as its consi
 ## 4. Finishing up
 Essentially at this point the server is ready for interaction with the program. There are still a few things you might want to do.
 
-1. Find out local ip and netmask of the server, write them down or memorize them.
+* Find out local ip and netmask of the server, write them down or memorize them.
 ```bash
 # Make sure you are looking at the correct interface and not loopback (Correct ip is not 127.0.0.1)
 ifconfig
 ```
 
-2. Find out the gateway of your server, write this down as well.
+* Find out the gateway of your server, write this down as well.
 ```bash
 route
 ```
 
-3. Give your server a static IP lease. If you have access to the router which is providing the server with its current IP lease, you could set it a static IP lease, that way if a connection is interrupted for a longer period the IP does not get leased to another client and thus will avoid problems in the long run.
+* Give your server a static IP lease. If you have access to the router which is providing the server with its current IP lease, you could set it a static IP lease, that way if a connection is interrupted for a longer period the IP does not get leased to another client and thus will avoid problems in the long run.
 
-4. Optionally install packages which are going to be installed by the script, you will have more feedback and the script will work faster if you do this.
+* Optionally install packages which are going to be installed by the script, you will have more feedback and the script will work faster if you do this.
 ```bash
 sudo apt install attr build-essential libacl1-dev libattr1-dev \
    libblkid-dev libgnutls-dev libreadline-dev python-dev libpam0g-dev \
