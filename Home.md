@@ -4,10 +4,14 @@ Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download
 
 **The program in a nutshell: ** The program takes an Ubuntu 16.04 server and turns it into an Active Directory Domain Controller running on Samba 4.
 
+
+
 ## In detail explanations
 
 * [Setting up the server](../wiki/Setting%20up%20the%20server)
 * [Running the program - Interface explained](../wiki/The%20Program%20-%20Interface%20Explained)
+
+
 
 ## Download
 
@@ -18,6 +22,8 @@ To run the program you must have JRE 1.8 or later installed on the computer whic
 ```bash
 $ java -jar ADDCBuilder-1.0-RELEASE.jar
 ```
+
+
 
 ## Server set-up
 
@@ -36,6 +42,8 @@ $ java -jar ADDCBuilder-1.0-RELEASE.jar
 $ sudo apt update && sudo apt upgrade -y
 ```
 
+
+
 ## Creating an ADDC with the program.
 
 * Configure server according to the previous step.
@@ -48,6 +56,8 @@ Common places where the script will get stuck are (console outputs):
 * Installing new packages.
 * Rebooting (This should not take too long)
 * Installing samba and provisioning domain (Since it is installing new packages again, it might take a while)
+
+
 
 ## How do I know the program succeeded.
 
@@ -66,6 +76,8 @@ $ sudo smbclient -L hostname.domain.net -U 'administrator'
 
 $ sudo smbclient //localhost/netlogon -U 'administrator'
 ```
+
+
 
 ## How does the program work.
 Essentially the program works on the algorithm provided by Jim Shaver in his blog, if you wish to understand why something is done the way it is done then consult his blog or his VOD at: [https://jimshaver.net/2016/05/30/setting-up-an-active-directory-domain-controller-using-samba-4-on-ubuntu-16-04/](Link URL)
