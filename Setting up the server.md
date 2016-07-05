@@ -1,5 +1,5 @@
 # Setting up a blank Ubuntu 16.04 Server for ADDC deployment #
-[<- Main Page](../wiki/Home)          [Running the program - Interface explained ->](../wiki/The%20Program%20-%20Interface%20Explained)
+[<- Main Page](../wiki/Home)     |     [Running the program - Interface explained ->](../wiki/The%20Program%20-%20Interface%20Explained)
 
 ## 1. Download Ubuntu 16.04 Server 
 You can find a download from their website: [http://www.ubuntu.com/download/server](http://www.ubuntu.com/download/server)
