@@ -15,7 +15,7 @@ Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download
 
 ## Download
 
-The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuilder-1.0-RELEASE.jar] or from this [repo.](../raw/2450711aacb846a13220a3924167669e2fe99063/build/libs/ADDCBuilder-1.0-RELEASE.jar)
+The program can be downloaded from: http://phantomarts.ee/ADDCBuilder/ADDCBuilder-1.0-RELEASE.jar or from this [repo.](../raw/2450711aacb846a13220a3924167669e2fe99063/build/libs/ADDCBuilder-1.0-RELEASE.jar)
 
 To run the program you must have JRE 1.8 or later installed on the computer which is going to be running it. If you have all the dependencies then it should work if you double click the file or you can run it from the command line with: 
 
@@ -29,7 +29,7 @@ $ java -jar ADDCBuilder-1.0-RELEASE.jar
 
 **NB!** Any time you wish to build an Active Directory Domain Controller using Samba and Ubuntu Server I highly recommend starting with a blank Ubuntu 16.04 server. **This program only works with Ubuntu Server 16.04.**
 
-* Download a server image from [http://www.ubuntu.com/server](Link URL).
+* Download a server image from http://www.ubuntu.com/server .
 * Install the server on the machine or virtual machine you wish to use as an ADDC.
     * SSH server can be installed during the initial Ubuntu Server install however getting an updated version post install is recommended.
 * Install the krb5-user package. Enter anything as a realm as long as you keep using it with the server in the next prompts.
@@ -80,4 +80,4 @@ $ sudo smbclient //localhost/netlogon -U 'administrator'
 
 
 ## How does the program work.
-Essentially the program works on the algorithm provided by Jim Shaver in his blog, if you wish to understand why something is done the way it is done then consult his blog or his VOD at: [https://jimshaver.net/2016/05/30/setting-up-an-active-directory-domain-controller-using-samba-4-on-ubuntu-16-04/](Link URL)
+Essentially the program works on the algorithm provided by Jim Shaver in his blog, if you wish to understand why something is done the way it is done then consult his blog or his VOD at: https://jimshaver.net/2016/05/30/setting-up-an-active-directory-domain-controller-using-samba-4-on-ubuntu-16-04/
