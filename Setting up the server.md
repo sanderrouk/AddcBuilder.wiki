@@ -40,7 +40,9 @@ ifconfig
 route
 ```
 
-3. Optionally install packages which are going to be installed by the script, you will have more feedback and the script will work faster if you do this.
+3. Give your server a static IP lease. If you have access to the router which is providing the server with its current IP lease, you could set it a static IP lease, that way if a connection is interrupted for a longer period the IP does not get leased to another client and thus will avoid problems in the long run.
+
+4. Optionally install packages which are going to be installed by the script, you will have more feedback and the script will work faster if you do this.
 ```bash
 sudo apt install attr build-essential libacl1-dev libattr1-dev \
    libblkid-dev libgnutls-dev libreadline-dev python-dev libpam0g-dev \
