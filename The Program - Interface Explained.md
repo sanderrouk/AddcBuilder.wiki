@@ -1,5 +1,6 @@
 # The Program - Interface Explained #
 [<- Main Page](../wiki/Home)
+
 The program consists of two parts, the necessary fields for operation, and the console. Below you can see a screenshot of the program and the fields and what to enter explained.
 
 ![UI.png](https://bitbucket.org/repo/jMzxg7/images/3963277955-UI.png)
@@ -33,3 +34,5 @@ Information, examples below
 13 - Create ADDC button which is going to run the program. NOTE, it does not check for entries and accepts bad 
 entries so be careful about it.
 
+## Example of a successful output with filled in boxes ##
+![Screenshot_20160706_014131.png](https://bitbucket.org/repo/jMzxg7/images/293577967-Screenshot_20160706_014131.png)
