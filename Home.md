@@ -52,7 +52,7 @@ $ sudo apt update && sudo apt upgrade -y
 * Run program and enter the appropriate details, if you are confused about what to enter where hover over the fields with your cursor.
 * Press Create ADDC and wait, the set-up can take up to 30 min or even longer depending on your internet (Some packages might get updated and some need to be installed).
 
-**NOTE** The program will look like it is stuck at some points, usually after it has started to download or upgrade packages, that's why it is recommended to run upgrades prior to running the program. 
+**NOTE** The program will look like it is stuck at some points, if you don't see any errors in the console or the UI remains responsive then this is not the case, usually after it has started to download or upgrade packages, that's why it is recommended to run upgrades prior to running the program. 
 Common places where the script will get stuck are (console outputs):
 * Updating packages and running upgrades.
 * Installing new packages.
