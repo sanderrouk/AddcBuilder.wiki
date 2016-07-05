@@ -9,7 +9,7 @@ Why? Well because it supports Samba and can be accessed from anywhere provided p
 sudo sh -c 'echo "deb http://download.webmin.com/download/repository sarge contrib" > /etc/apt/sources.list.d/webmin.list' &&
 wget -qO - http://www.webmin.com/jcameron-key.asc | sudo apt-key add - &&
 sudo apt-get update &&
-sudo apt-get install webmin
+sudo apt-get install webmin -y
 ```
 Webmin can now be accessed from https://server-ip:10000 note the port, it is important.
 
