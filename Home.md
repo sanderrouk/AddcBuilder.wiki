@@ -19,16 +19,15 @@ java -jar ADDCBuilder-1.0-RELEASE.jar
 
 * Download a server image from [http://www.ubuntu.com/server](Link URL).
 * Install the server on the machine or virtual machine you wish to use as an ADDC.
-  * SSH server can be installed during the initial Ubuntu Server install however getting an updated version post install is recommended.
+    * SSH server can be installed during the initial Ubuntu Server install however getting an updated version post install is recommended.
 * Install the krb5-user package. Enter anything as a realm as long as you keep using it with the server in the next prompts.
-  * Enter the same server.realm for both server prompts.
+    * Enter the same server.realm for both server prompts.
 * Install additional configurations to your own pleasing.
 
 **Note:** It is recommended to update packages and run upgrades prior to running the automated program as it does not post console messages in real time.
 
 ```
 sudo apt update && sudo apt upgrade -y
-
 ```
 
 ## Creating an ADDC with the program.
