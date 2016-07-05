@@ -1,42 +1,38 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download the program, what is needed to run it and how to use the program.
 
-## Wiki features
+## Download
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuilder-1.0-RELEASE.jar](Link URL)
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
-
-Go ahead and try:
+To run the program you must have JRE 1.8 or later installed on the computer which is going to be running it. If you have all the dependencies then it should work if you double click the file or you can run it from the command line with: 
 
 ```
-$ git clone https://sandervend@bitbucket.org/sandervend/ubuntu16.04-addc-builder.git/wiki
-```
-
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
-
-## Syntax highlighting
-
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://pygments.org/
-
-
-Here's an example of some Python code:
+java -jar ADDCBuilder-1.0-RELEASE.jar
 
 ```
-#!python
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
+## Server set-up
+
+**NB!** Any time you wish to build an Active Directory Domain Controller using Samba and Ubuntu Server I highly recommend starting with a blank Ubuntu 16.04 server. **This program only works with the Ubuntu 16.04 version.**
+
+* Download a server image from [http://www.ubuntu.com/server](Link URL).
+* Install the server on the machine or virtual machine you wish to use as an ADDC.
+  * SSH server can be installed during the initial Ubuntu Server install however getting an updated version post install is recommended.
+* Install the krb5-user package. Enter anything as a realm as long as you keep using it with the server in the next prompts.
+  * Enter the same server.realm for both server prompts.
+* Install additional configurations to your own pleasing.
+
+**Note:** It is recommended to update packages and run upgrades prior to running the automated program as it does not post console messages in real time.
+
+```
+sudo apt update && sudo apt upgrade -y
+
 ```
 
+## Creating an ADDC with the program.
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+* Configure server according to the previous step.
+* Run program and enter the appropriate details, if you are confused about what to enter where hover over the fields with your cursor.
+* Press Create ADDC and wait, the set-up 
