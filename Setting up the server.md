@@ -49,3 +49,5 @@ sudo apt install attr build-essential libacl1-dev libattr1-dev \
    python-dnspython gdb pkg-config libpopt-dev libldap2-dev \
    dnsutils libbsd-dev attr krb5-user docbook-xsl libcups2-dev acl ntp ntpdate winbind
 ```
+
+From here continue with [Running the program - Interface explained ->](../wiki/The%20Program%20-%20Interface%20Explained)
