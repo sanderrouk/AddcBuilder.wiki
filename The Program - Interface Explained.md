@@ -36,3 +36,20 @@ entries so be careful about it.
 
 ## Example of a successful output with filled in boxes ##
 ![Screenshot_20160706_014131.png](https://bitbucket.org/repo/jMzxg7/images/293577967-Screenshot_20160706_014131.png)
+
+## What now? ##
+Now either test your domain even further with:
+
+```bash
+# Replace DOMAIN.NET with your fully qualified domain, needs to be in CAPS
+$ kinit administrator@DOMAIN.NET
+$ klist
+# Replace hostname with the name of the machine and domain.net with your FQD, can be lower case.
+$ sudo smbclient -L hostname.domain.net -U 'administrator'
+$ sudo smbclient //localhost/netlogon -U 'administrator'
+```
+
+Or consult the Samba wiki to start using the domain:
+[https://wiki.samba.org/index.php/Main_Page](https://wiki.samba.org/index.php/Main_Page)
+
+[<- Back](../wiki/Home)
