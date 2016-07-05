@@ -27,7 +27,7 @@ $ java -jar ADDCBuilder-1.0-RELEASE.jar
 
 ## Server set-up
 
-**NB!** Any time you wish to build an Active Directory Domain Controller using Samba and Ubuntu Server I highly recommend starting with a blank Ubuntu 16.04 server. **This program only works with the Ubuntu 16.04 version.**
+**NB!** Any time you wish to build an Active Directory Domain Controller using Samba and Ubuntu Server I highly recommend starting with a blank Ubuntu 16.04 server. **This program only works with Ubuntu Server 16.04.**
 
 * Download a server image from [http://www.ubuntu.com/server](Link URL).
 * Install the server on the machine or virtual machine you wish to use as an ADDC.
