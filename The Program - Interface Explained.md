@@ -5,6 +5,7 @@ The program consists of two parts, the necessary fields for operation, and the c
 ![UI.png](https://bitbucket.org/repo/jMzxg7/images/3963277955-UI.png)
 
 Information, examples below
+
 1 - IP of the machine which is going to be the ADDC.
 2 - Username with rights to run commands with sudo.
 3 - Password of the username in 2.
