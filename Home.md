@@ -15,7 +15,7 @@ Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download
 
 ## Download
 
-The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuilder-1.0-RELEASE.jar](Link URL)
+The program can be downloaded from: [http://phantomarts.ee/ADDCBuilder/ADDCBuilder-1.0-RELEASE.jar](Link URL) or from this [repo.](../../raw/2450711aacb846a13220a3924167669e2fe99063/build/libs/ADDCBuilder-1.0-RELEASE.jar)
 
 To run the program you must have JRE 1.8 or later installed on the computer which is going to be running it. If you have all the dependencies then it should work if you double click the file or you can run it from the command line with: 
 
