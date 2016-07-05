@@ -26,3 +26,5 @@ However if it needs to be installed then the following commands should be used:
 sudo apt update && sudo apt install byobu -y &&
 byobu-enable
 ```
+
+[Byobu reference. ](https://help.ubuntu.com/community/Byobu)
