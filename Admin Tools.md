@@ -6,9 +6,9 @@ Some users find it helpful to install tools which are going to make administerin
 ## WebMin - Web interface for the server ##
 Why? Well because it supports Samba and can be accessed from anywhere provided port forwarding is done in the right way.
 ```bash
-sudo sh -c 'echo "deb http://download.webmin.com/download/repository sarge contrib" > /etc/apt/sources.list.d/webmin.list'
-wget -qO - http://www.webmin.com/jcameron-key.asc | sudo apt-key add -
-sudo apt-get update
+sudo sh -c 'echo "deb http://download.webmin.com/download/repository sarge contrib" > /etc/apt/sources.list.d/webmin.list' &&
+wget -qO - http://www.webmin.com/jcameron-key.asc | sudo apt-key add - &&
+sudo apt-get update &&
 sudo apt-get install webmin
 ```
 Webmin can now be accessed from https://server-ip:10000 note the port, it is important.
