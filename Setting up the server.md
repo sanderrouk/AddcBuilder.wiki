@@ -9,7 +9,7 @@ Install the Ubuntu server onto a machine you are going to be using(works fine on
 Be sure to write down the admin username and password which you used to install the server with.
 **NOTE** While installing the server software you are going to be prompted with a package selection, you can use that to install openssh-server, however it is recommended to install it after updating and upgrading packages first. See next step.
 
-**Recommended: Since this is going to be your ADDC, you should chose to run security automatically!**
+**Recommended: Since this is going to be your ADDC, you should chose to run security updates automatically!**
 
 ![Screenshot_20160705_233028.png](https://bitbucket.org/repo/jMzxg7/images/3520292570-Screenshot_20160705_233028.png)
 
