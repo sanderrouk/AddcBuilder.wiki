@@ -1,6 +1,6 @@
 Welcome to the Ubuntu 16.04 ADDC Builder Wiki. Here you can find how to download the program, what is needed to run it and how to use the program.
 
-**The program in a nutshell: ** The program takes an Ubuntu 16.04 server and turns it into an Active Directory Domain Controller running on Samba 4.
+**The program in a nutshell:** The program takes an Ubuntu 16.04 server and turns it into an Active Directory Domain Controller running on Samba 4.
 
 
 
